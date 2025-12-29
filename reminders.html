@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Управление напоминаниями для привычек в Habit Flow">
+  <meta name="keywords" content="напоминания, уведомления, привычки, таймеры">
+  <meta name="author" content="Habit Flow Team">
+  <title>Напоминания | Habit Flow</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Nunito:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Хедер -->
+  <header class="header">
+    <div class="container">
+      <nav class="navbar">
+        <a href="index.html" class="logo">
+          <i class="fas fa-chart-line"></i>
+          <span>Habit<span class="logo-accent">Flow</span></span>
+        </a>
+        
+        <ul class="nav-menu">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="dashboard.html">Кабинет</a></li>
+          <li><a href="stats.html">Статистика</a></li>
+          <li><a href="reminders.html" class="active">Напоминания</a></li>
+        </ul>
+        
+        <div class="nav-buttons">
+          <button class="btn btn-primary" id="enable-notifications">
+            <i class="fas fa-bell"></i> Включить уведомления
+          </button>
+          <button class="menu-toggle">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Основной контент -->
+  <main class="reminders-container">
+    <div class="container">
+      <div class="page-header">
+        <h1><i class="fas fa-bell"></i> Умные напоминания</h1>
+        <p>Настрой персональные уведомления для каждой привычки в оптимальное время</p>
+      </div>
+
+      <!-- Быстрые действия -->
+      <div class="quick-actions">
+        <button class="btn btn-primary" id="quick-reminder">
+          <i class="fas fa-plus"></i> Быстрое напоминание
+        </button>
+        <button class="btn btn-outline" id="import-habits">
+          <i class="fas fa-upload"></i> Импорт из привычек
+        </button>
+        <button class="btn btn-outline" id="test-notification">
+          <i class="fas fa-bell"></i> Тест уведомления
+        </button>
+      </div>
+
+      <div class="content-grid">
+        <!-- Список напоминаний -->
+        <div class="content-card">
+          <div class="card-header">
+            <h2><i class="fas fa-list"></i> Активные напоминания</h2>
+            <div class="reminder-status">
+              <span class="status-indicator active"></span>
+              <span id="active-count">0</span> активно
+            </div>
+          </div>
+          
+          <div id="reminders-container">
+            <!-- Напоминания будут здесь -->
+          </div>
+        </div>
+
+        <!-- Добавление напоминания -->
+        <div class="content-card">
+          <h2><i class="fas fa-plus-circle"></i> Новое напоминание</h2>
+          <form id="reminder-form">
+            <div class="form-group">
+              <label for="reminder-name"><i class="fas fa-tag"></i> Название</label>
+              <input type="text" id="reminder-name" placeholder="Например: Утренняя зарядка" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="reminder-habit"><i class="fas fa-list-check"></i> Привычка (опционально)</label>
+              <select id="reminder-habit">
+                <option value="">Не привязывать к привычке</option>
+                <!-- Список привычек будет здесь -->
+              </select>
+            </div>
+            
+            <div class="form-row">
+              <div class="form-group">
+                <label for="reminder-time"><i class="fas fa-clock"></i> Время</label>
+                <input type="time" id="reminder-time" required>
+              </div>
+              
+              <div class="form-group">
+                <label for="reminder-repeat"><i class="fas fa-repeat"></i> Повтор</label>
+                <select id="reminder-repeat">
+                  <option value="daily">Ежедневно</option>
+                  <option value="weekdays">По будням</option>
+                  <option value="weekends">По выходным</option>
+                  <option value="weekly">Еженедельно</option>
+                  <option value="custom">Кастомный</option>
+                </select>
+              </div>
+            </div>
+            
+            <div class="form-group">
+              <label for="reminder-message"><i class="fas fa-comment"></i> Сообщение</label>
+              <textarea id="reminder-message" placeholder="Мотивирующее сообщение..." rows="3"></textarea>
+            </div>
+            
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">
+                <i class="fas fa-plus"></i> Добавить напоминание
+              </button>
+              <button type="button" class="btn btn-outline" id="preview-notification">
+                <i class="fas fa-eye"></i> Предпросмотр
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- Настройки уведомлений -->
+      <div class="content-card">
+        <h2><i class="fas fa-cog"></i> Настройки уведомлений</h2>
+        <div class="settings-grid">
+          <div class="setting-item">
+            <div class="setting-info">
+              <h3>Push-уведомления</h3>
+              <p>Получать уведомления даже когда сайт не открыт</p>
+            </div>
+            <label class="switch">
+              <input type="checkbox" id="push-notifications" checked>
+              <span class="slider"></span>
+            </label>
+          </div>
+          
+          <div class="setting-item">
+            <div class="setting-info">
+              <h3>Звуковые оповещения</h3>
+              <p>Воспроизводить звук при получении уведомления</p>
+            </div>
+            <label class="switch">
+              <input type="checkbox" id="sound-notifications" checked>
+              <span class="slider"></span>
+            </label>
+          </div>
+          
+          <div class="setting-item">
+            <div class="setting-info">
+              <h3>Утренние напоминания</h3>
+              <p>Ежедневный обзор предстоящих привычек</p>
+            </div>
+            <label class="switch">
+              <input type="checkbox" id="morning-digest">
+              <span class="slider"></span>
+            </label>
+          </div>
+          
+          <div class="setting-item">
+            <div class="setting-info">
+              <h3>Вечерний отчёт</h3>
+              <p>Сводка выполненных привычек за день</p>
+            </div>
+            <label class="switch">
+              <input type="checkbox" id="evening-digest">
+              <span class="slider"></span>
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <!-- Шаблоны напоминаний -->
+      <div class="content-card">
+        <h2><i class="fas fa-magic"></i> Готовые шаблоны</h2>
+        <div class="templates-grid">
+          <div class="template-card">
+            <h3>Утренняя рутина</h3>
+            <p>08:00 - Зарядка<br>08:30 - Медитация<br>09:00 - Планирование дня</p>
+            <button class="btn btn-outline btn-small use-template">
+              <i class="fas fa-plus"></i> Использовать
+            </button>
+          </div>
+          
+          <div class="template-card">
+            <h3>Рабочий день</h3>
+            <p>10:00 - Перерыв на глаза<br>13:00 - Обед<br>16:00 - Прогулка</p>
+            <button class="btn btn-outline btn-small use-template">
+              <i class="fas fa-plus"></i> Использовать
+            </button>
+          </div>
+          
+          <div class="template-card">
+            <h3>Вечерний ритуал</h3>
+            <p>20:00 - Чтение<br>21:30 - Отражение дня<br>22:00 - Подготовка ко сну</p>
+            <button class="btn btn-outline btn-small use-template">
+              <i class="fas fa-plus"></i> Использовать
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Модальное окно для редактирования -->
+  <div id="edit-modal" class="modal">
+    <div class="modal-content">
+      <span class="close-modal">&times;</span>
+      <h2><i class="fas fa-edit"></i> Редактировать напоминание</h2>
+      <form id="edit-reminder-form">
+        <input type="hidden" id="edit-reminder-id">
+        <!-- Форма аналогична форме добавления -->
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

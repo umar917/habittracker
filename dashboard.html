@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Личный кабинет Habit Flow - управляй своими привычками и достигай целей">
+  <meta name="keywords" content="личный кабинет, привычки, трекер, цели">
+  <meta name="author" content="Habit Flow Team">
+  <title>Личный кабинет | Habit Flow</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Nunito:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Хедер -->
+  <header class="header">
+    <div class="container">
+      <nav class="navbar">
+        <a href="index.html" class="logo">
+          <i class="fas fa-chart-line"></i>
+          <span>Habit<span class="logo-accent">Flow</span></span>
+        </a>
+        
+        <ul class="nav-menu">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="dashboard.html" class="active">Кабинет</a></li>
+          <li><a href="stats.html">Статистика</a></li>
+          <li><a href="reminders.html">Напоминания</a></li>
+        </ul>
+        
+        <div class="nav-buttons">
+          <button class="btn btn-outline" id="theme-toggle">
+            <i class="fas fa-moon"></i>
+          </button>
+          <button class="menu-toggle">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Основной контент -->
+  <main class="dashboard-container">
+    <div class="container">
+      <div class="page-header">
+        <h1>Добро пожаловать, <span id="username">Пользователь</span>!</h1>
+        <p>Здесь ты можешь отслеживать свои привычки и ставить новые цели.</p>
+      </div>
+
+      <!-- Быстрая статистика -->
+      <div class="quick-stats">
+        <div class="stats-grid">
+          <div class="stat-card">
+            <i class="fas fa-check-circle"></i>
+            <h3>Выполнено сегодня</h3>
+            <p id="today-stats">0 из 0</p>
+          </div>
+          <div class="stat-card">
+            <i class="fas fa-fire"></i>
+            <h3>Текущая серия</h3>
+            <p id="current-streak">0 дней</p>
+          </div>
+          <div class="stat-card">
+            <i class="fas fa-trophy"></i>
+            <h3>Лучшая серия</h3>
+            <p id="best-streak-dash">0 дней</p>
+          </div>
+          <div class="stat-card">
+            <i class="fas fa-star"></i>
+            <h3>Успешность</h3>
+            <p id="success-rate">0%</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="content-grid">
+        <!-- Список привычек -->
+        <div class="content-card">
+          <div class="card-header">
+            <h2><i class="fas fa-list-check"></i> Мои привычки</h2>
+            <button class="btn btn-primary btn-small" id="add-habit-btn">
+              <i class="fas fa-plus"></i> Новая привычка
+            </button>
+          </div>
+          
+          <div id="habits-container">
+            <!-- Список привычек будет здесь -->
+          </div>
+          
+          <!-- Форма добавления привычки -->
+          <div id="habit-form-container" style="display: none;">
+            <form id="habit-form" class="form-inline">
+              <input type="text" id="habit-name" placeholder="Название привычки" required>
+              <select id="habit-category">
+                <option value="health">Здоровье</option>
+                <option value="learning">Обучение</option>
+                <option value="productivity">Продуктивность</option>
+                <option value="hobbies">Хобби</option>
+                <option value="other">Другое</option>
+              </select>
+              <button type="submit" class="btn btn-primary">
+                <i class="fas fa-plus"></i> Добавить
+              </button>
+              <button type="button" class="btn btn-outline" id="cancel-habit-btn">
+                Отмена
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <!-- Календарь прогресса -->
+        <div class="content-card">
+          <h2><i class="fas fa-calendar-check"></i> Прогресс за месяц</h2>
+          <div id="calendar-view">
+            <!-- Календарь будет здесь -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Цели на неделю -->
+      <div class="content-card">
+        <h2><i class="fas fa-bullseye"></i> Цели на эту неделю</h2>
+        <div class="weekly-goals">
+          <div class="goal-item">
+            <div class="goal-info">
+              <h3>Выполнить все привычки 5 дней подряд</h3>
+              <div class="goal-progress">
+                <div class="progress-bar">
+                  <div class="progress-fill" style="width: 60%"></div>
+                </div>
+                <span>3/5 дней</span>
+              </div>
+            </div>
+            <span class="goal-reward">🎯 50 очков</span>
+          </div>
+          <!-- Другие цели -->
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

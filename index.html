@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Habit Flow - умный трекер привычек для достижения целей. Начни менять свою жизнь сегодня!">
+  <meta name="keywords" content="привычки, трекер привычек, продуктивность, цели, саморазвитие">
+  <meta name="author" content="Habit Flow Team">
+  <title>Habit Flow - Трекер Привычек</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Nunito:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Хедер с навигацией -->
+  <header class="header">
+    <div class="container">
+      <nav class="navbar">
+        <a href="index.html" class="logo">
+          <i class="fas fa-chart-line"></i>
+          <span>Habit<span class="logo-accent">Flow</span></span>
+        </a>
+        
+        <ul class="nav-menu">
+          <li><a href="index.html" class="active">Главная</a></li>
+          <li><a href="dashboard.html">Кабинет</a></li>
+          <li><a href="stats.html">Статистика</a></li>
+          <li><a href="reminders.html">Напоминания</a></li>
+          <li><a href="#features" class="nav-link">Возможности</a></li>
+          <li><a href="#pricing" class="nav-link">Тарифы</a></li>
+        </ul>
+        
+        <div class="nav-buttons">
+          <a href="dashboard.html" class="btn btn-primary">
+            <i class="fas fa-rocket"></i> Начать
+          </a>
+          <button class="menu-toggle">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Герой-секция -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-text">
+          <h1 class="hero-title">Создай <span class="highlight">идеальные привычки</span> с умным трекером</h1>
+          <p class="hero-subtitle">Habit Flow помогает формировать полезные привычки, отслеживать прогресс и достигать целей с помощью персонализированных напоминаний и аналитики.</p>
+          
+          <div class="hero-buttons">
+            <a href="dashboard.html" class="btn btn-primary btn-large">
+              <i class="fas fa-play-circle"></i> Начать бесплатно
+            </a>
+            <a href="#features" class="btn btn-secondary btn-large">
+              <i class="fas fa-info-circle"></i> Узнать больше
+            </a>
+          </div>
+          
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-number">10,000+</span>
+              <span class="stat-label">пользователей</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">92%</span>
+              <span class="stat-label">успешных привычек</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">4.8</span>
+              <span class="stat-label">рейтинг приложения</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="hero-image">
+          <div class="dashboard-preview">
+            <img src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Dashboard Preview">
+            <div class="floating-badge">
+              <i class="fas fa-check-circle"></i>
+              <span>Привычка выполнена!</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Секция возможностей -->
+  <section id="features" class="features">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Почему выбирают <span class="highlight">Habit Flow</span>?</h2>
+        <p class="section-subtitle">Все инструменты для формирования устойчивых привычек в одном месте</p>
+      </div>
+      
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-bell"></i>
+          </div>
+          <h3>Умные напоминания</h3>
+          <p>Персонализированные уведомления в оптимальное время для формирования привычек.</p>
+          <a href="reminders.html" class="feature-link">Попробовать <i class="fas fa-arrow-right"></i></a>
+        </div>
+        
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-chart-pie"></i>
+          </div>
+          <h3>Детальная аналитика</h3>
+          <p>Визуализация прогресса, графики успеха и рекомендации для улучшения результатов.</p>
+          <a href="stats.html" class="feature-link">Смотреть <i class="fas fa-arrow-right"></i></a>
+        </div>
+        
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-trophy"></i>
+          </div>
+          <h3>Система мотивации</h3>
+          <p>Награды, достижения и челленджи для поддержания энтузиазма на протяжении всего пути.</p>
+        </div>
+        
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-mobile-alt"></i>
+          </div>
+          <h3>Доступ везде</h3>
+          <p>Синхронизация между устройствами. Работает на компьютере, планшете и телефоне.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Секция как это работает -->
+  <section class="how-it-works">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Как работает <span class="highlight">Habit Flow</span>?</h2>
+        <p class="section-subtitle">Всего 4 простых шага к новым привычкам</p>
+      </div>
+      
+      <div class="steps">
+        <div class="step">
+          <div class="step-number">1</div>
+          <div class="step-content">
+            <h3>Выбери привычку</h3>
+            <p>Определи, какую привычку ты хочешь развить или от какой избавиться.</p>
+          </div>
+        </div>
+        
+        <div class="step">
+          <div class="step-number">2</div>
+          <div class="step-content">
+            <h3>Настрой напоминания</h3>
+            <p>Установи удобное время для уведомлений и повторений.</p>
+          </div>
+        </div>
+        
+        <div class="step">
+          <div class="step-number">3</div>
+          <div class="step-content">
+            <h3>Отслеживай прогресс</h3>
+            <p>Отмечай выполненные дни и следи за своей серией успеха.</p>
+          </div>
+        </div>
+        
+        <div class="step">
+          <div class="step-number">4</div>
+          <div class="step-content">
+            <h3>Достигай целей</h3>
+            <p>Получай награды и наблюдай, как меняется твоя жизнь.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Секция отзывов -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Что говорят <span class="highlight">наши пользователи</span>?</h2>
+        <p class="section-subtitle">Реальные истории успеха с Habit Flow</p>
+      </div>
+      
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="testimonial-content">
+            <p>"Благодаря Habit Flow я наконец-то начал бегать по утрам. Уже 45 дней подряд!"</p>
+          </div>
+          <div class="testimonial-author">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Алексей">
+            <div>
+              <h4>Алексей Иванов</h4>
+              <span>Использует 3 месяца</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="testimonial-card">
+          <div class="testimonial-content">
+            <p>"Приложение помогло мне читать по 30 минут в день. За год прочитал 24 книги!"</p>
+          </div>
+          <div class="testimonial-author">
+            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Мария">
+            <div>
+              <h4>Мария Петрова</h4>
+              <span>Использует 8 месяцев</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="testimonial-card">
+          <div class="testimonial-content">
+            <p>"С Habit Flow я бросил курить и начал медитировать. Лучшее приложение для саморазвития."</p>
+          </div>
+          <div class="testimonial-author">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Дмитрий">
+            <div>
+              <h4>Дмитрий Сидоров</h4>
+              <span>Использует 1 год</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Секция тарифов -->
+  <section id="pricing" class="pricing">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Выбери свой <span class="highlight">тарифный план</span></h2>
+        <p class="section-subtitle">Начни бесплатно, переходи на премиум, когда будешь готов</p>
+      </div>
+      
+      <div class="pricing-cards">
+        <div class="pricing-card">
+          <div class="pricing-header">
+            <h3>Бесплатный</h3>
+            <div class="price">0₽ <span>/месяц</span></div>
+          </div>
+          <ul class="pricing-features">
+            <li><i class="fas fa-check"></i> До 5 привычек</li>
+            <li><i class="fas fa-check"></i> Базовые напоминания</li>
+            <li><i class="fas fa-check"></i> Статистика за 7 дней</li>
+            <li><i class="fas fa-times"></i> Расширенная аналитика</li>
+            <li><i class="fas fa-times"></i> Кастомные уведомления</li>
+          </ul>
+          <a href="dashboard.html" class="btn btn-outline">Начать бесплатно</a>
+        </div>
+        
+        <div class="pricing-card popular">
+          <div class="popular-badge">Популярный</div>
+          <div class="pricing-header">
+            <h3>Премиум</h3>
+            <div class="price">299₽ <span>/месяц</span></div>
+          </div>
+          <ul class="pricing-features">
+            <li><i class="fas fa-check"></i> Неограниченные привычки</li>
+            <li><i class="fas fa-check"></i> Умные напоминания</li>
+            <li><i class="fas fa-check"></i> Полная статистика</li>
+            <li><i class="fas fa-check"></i> Экспорт данных</li>
+            <li><i class="fas fa-check"></i> Приоритетная поддержка</li>
+          </ul>
+          <a href="#" class="btn btn-primary">Выбрать премиум</a>
+        </div>
+        
+        <div class="pricing-card">
+          <div class="pricing-header">
+            <h3>Годовой</h3>
+            <div class="price">249₽ <span>/месяц</span></div>
+            <div class="price-note">Экономия 20%</div>
+          </div>
+          <ul class="pricing-features">
+            <li><i class="fas fa-check"></i> Все возможности Премиум</li>
+            <li><i class="fas fa-check"></i> Годовая оплата</li>
+            <li><i class="fas fa-check"></i> Персональный коучинг</li>
+            <li><i class="fas fa-check"></i> Ранний доступ к новым функциям</li>
+            <li><i class="fas fa-check"></i> Премиум-шаблоны привычек</li>
+          </ul>
+          <a href="#" class="btn btn-outline">Выбрать годовой</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA секция -->
+  <section class="cta">
+    <div class="container">
+      <div class="cta-content">
+        <h2>Начни менять свои привычки <span class="highlight">уже сегодня</span></h2>
+        <p>Присоединяйся к 10,000+ пользователей, которые уже изменили свою жизнь с Habit Flow</p>
+        <a href="dashboard.html" class="btn btn-primary btn-large">
+          <i class="fas fa-rocket"></i> Создать бесплатный аккаунт
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Футер -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-col">
+          <a href="index.html" class="logo">
+            <i class="fas fa-chart-line"></i>
+            <span>Habit<span class="logo-accent">Flow</span></span>
+          </a>
+          <p>Умный трекер привычек для достижения ваших целей. Начни менять жизнь сегодня.</p>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-telegram"></i></a>
+            <a href="#"><i class="fab fa-vk"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Продукт</h4>
+          <ul>
+            <li><a href="dashboard.html">Личный кабинет</a></li>
+            <li><a href="stats.html">Статистика</a></li>
+            <li><a href="reminders.html">Напоминания</a></li>
+            <li><a href="#features">Возможности</a></li>
+            <li><a href="#pricing">Тарифы</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Компания</h4>
+          <ul>
+            <li><a href="#">О нас</a></li>
+            <li><a href="#">Блог</a></li>
+            <li><a href="#">Карьера</a></li>
+            <li><a href="#">Контакты</a></li>
+            <li><a href="#">Партнёрство</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Поддержка</h4>
+          <ul>
+            <li><a href="#">Помощь</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Сообщество</a></li>
+            <li><a href="#">Конфиденциальность</a></li>
+            <li><a href="#">Условия использования</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2025 Habit Flow. Все права защищены.</p>
+        <div class="footer-links">
+          <a href="#">Политика конфиденциальности</a>
+          <a href="#">Условия использования</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Детальная статистика ваших привычек в Habit Flow">
+  <meta name="keywords" content="статистика, аналитика, графики, привычки">
+  <meta name="author" content="Habit Flow Team">
+  <title>Статистика | Habit Flow</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Nunito:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <!-- Хедер -->
+  <header class="header">
+    <div class="container">
+      <nav class="navbar">
+        <a href="index.html" class="logo">
+          <i class="fas fa-chart-line"></i>
+          <span>Habit<span class="logo-accent">Flow</span></span>
+        </a>
+        
+        <ul class="nav-menu">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="dashboard.html">Кабинет</a></li>
+          <li><a href="stats.html" class="active">Статистика</a></li>
+          <li><a href="reminders.html">Напоминания</a></li>
+        </ul>
+        
+        <div class="nav-buttons">
+          <button class="btn btn-outline" id="export-data">
+            <i class="fas fa-download"></i> Экспорт
+          </button>
+          <button class="menu-toggle">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Основной контент -->
+  <main class="stats-container">
+    <div class="container">
+      <div class="page-header">
+        <h1><i class="fas fa-chart-pie"></i> Детальная статистика</h1>
+        <p>Анализируй свой прогресс, находи закономерности и улучшай результаты</p>
+      </div>
+
+      <!-- Общая статистика -->
+      <div class="content-card">
+        <h2>Общий обзор</h2>
+        <div class="overview-stats">
+          <div class="overview-item">
+            <div class="overview-value" id="total-habits">0</div>
+            <div class="overview-label">Всего привычек</div>
+          </div>
+          <div class="overview-item">
+            <div class="overview-value" id="success-rate-stat">0%</div>
+            <div class="overview-label">Успешность</div>
+          </div>
+          <div class="overview-item">
+            <div class="overview-value" id="total-days">0</div>
+            <div class="overview-label">Всего дней</div>
+          </div>
+          <div class="overview-item">
+            <div class="overview-value" id="completion-rate">0%</div>
+            <div class="overview-label">Выполнение</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="content-grid">
+        <!-- График прогресса -->
+        <div class="content-card">
+          <h2>Прогресс за 30 дней</h2>
+          <canvas id="progressChart" height="300"></canvas>
+        </div>
+
+        <!-- Распределение по категориям -->
+        <div class="content-card">
+          <h2>Распределение привычек</h2>
+          <canvas id="categoryChart" height="300"></canvas>
+        </div>
+      </div>
+
+      <!-- Детальная статистика по привычкам -->
+      <div class="content-card">
+        <h2>Детали по привычкам</h2>
+        <div class="table-container">
+          <table class="stats-table">
+            <thead>
+              <tr>
+                <th>Привычка</th>
+                <th>Категория</th>
+                <th>Дней выполнено</th>
+                <th>Текущая серия</th>
+                <th>Лучшая серия</th>
+                <th>Успешность</th>
+              </tr>
+            </thead>
+            <tbody id="habits-stats-list">
+              <!-- Данные будут здесь -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Инсайты и рекомендации -->
+      <div class="content-card">
+        <h2><i class="fas fa-lightbulb"></i> Инсайты и рекомендации</h2>
+        <div class="insights">
+          <div class="insight-card">
+            <i class="fas fa-chart-line"></i>
+            <h3>Твоя лучшая привычка</h3>
+            <p id="best-habit">Загрузка...</p>
+          </div>
+          <div class="insight-card">
+            <i class="fas fa-clock"></i>
+            <h3>Лучшее время для выполнения</h3>
+            <p id="best-time">Загрузка...</p>
+          </div>
+          <div class="insight-card">
+            <i class="fas fa-calendar"></i>
+            <h3>Самый продуктивный день</h3>
+            <p id="best-day">Загрузка...</p>
+          </div>
+          <div class="insight-card">
+            <i class="fas fa-bullseye"></i>
+            <h3>Рекомендация</h3>
+            <p id="recommendation">Загрузка...</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
